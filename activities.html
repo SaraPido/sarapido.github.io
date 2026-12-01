@@ -1,374 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Activities — Sara Pidò</title>
-  <link rel="stylesheet" href="assets/css/style.css" />
-  <style>
-    .project-card {
-      background: var(--white);
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-      padding: 1.75rem;
-      margin-bottom: 1.25rem;
-      transition: all 0.25s;
-      display: grid;
-      grid-template-columns: auto 1fr;
-      gap: 1.25rem;
-      align-items: start;
-    }
-    .project-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-2px); }
-    .project-icon-box {
-      width: 52px;
-      height: 52px;
-      border-radius: 14px;
-      background: var(--teal-pale);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.6rem;
-      flex-shrink: 0;
-    }
-    .project-role {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--teal);
-      margin-bottom: 0.3rem;
-    }
-    .project-title {
-      font-family: var(--font-display);
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--ink);
-      margin-bottom: 0.4rem;
-      line-height: 1.3;
-    }
-    .project-org {
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--coral);
-      margin-bottom: 0.6rem;
-    }
-    .project-desc {
-      font-size: 0.9rem;
-      color: var(--ink-soft);
-      line-height: 1.65;
-      margin-bottom: 0.75rem;
-    }
-    @media (max-width: 500px) {
-      .project-card { grid-template-columns: 1fr; }
-    }
-
-    .service-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-      gap: 1rem;
-      margin-top: 1rem;
-    }
-
-    .mentoring-list {
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-      margin-top: 1rem;
-    }
-    .mentoring-item {
-      background: var(--white);
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-      padding: 1rem 1.25rem;
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      transition: all 0.2s;
-    }
-    .mentoring-item:hover { box-shadow: var(--shadow); }
-    .mentoring-badge {
-      font-size: 1.5rem;
-      flex-shrink: 0;
-    }
-    .mentoring-info {}
-    .mentoring-type { font-size: 0.75rem; font-weight: 700; color: var(--teal); letter-spacing: 0.08em; text-transform: uppercase; }
-    .mentoring-detail { font-size: 0.9rem; color: var(--ink-soft); }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research | Sara Pidò</title>
+  <meta name="description" content="Selected projects, academic service, mentoring and teaching.">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <div id="nav-container"></div>
-  <main>
-    <div class="page-hero fade-in">
-      <p class="section-subtitle">Research &amp; Service</p>
-      <h1>Activities</h1>
-      <p>Projects, academic service, mentoring, and scientific community contributions.</p>
+
+<div id="nav-container"></div>
+
+<main>
+  <div class="wrap page-head">
+    <div>
+      <p class="eyebrow">Research &amp; service</p>
+      <h1 class="page-title">Projects and activities</h1>
+      <p class="lead">Selected projects, academic service, mentoring and teaching, from industrial pilots to the classroom.</p>
     </div>
+  </div>
 
-    <!-- PROJECTS -->
-    <div class="section fade-in fade-in-delay-1">
-      <p class="section-subtitle">Selected Projects</p>
-      <h2 class="section-title">Research Projects</h2>
-
-      <div style="margin-top:1.5rem">
-
-        <div class="project-card">
-          <div class="project-icon-box">🚀</div>
-          <div>
-            <div class="project-role">AI Manager · June 2026 – Present</div>
-            <div class="project-title">First AI Product: From Concept to Pilot</div>
-            <div class="project-org">Institute Itech · Milan</div>
-            <div class="project-desc">
-              Brought the first product from concept to pilot, now in validation: requirements co-defined with neuroscientists, model development, software implementation, integration and testing, and regulatory compliance (GDPR, EU AI Act). Leading a team of 2 engineers and coordinating 3 neuroscientists.
-            </div>
-            <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
-              <span class="tag">Product Delivery</span>
-              <span class="tag">Team Leadership</span>
-              <span class="tag">EU AI Act</span>
-              <span class="tag">GDPR</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-icon-box">👓</div>
-          <div>
-            <div class="project-role">Technical Coordinator · 2025 – 2026</div>
-            <div class="project-title">On-device Computer Vision for Smart Eyewear</div>
-            <div class="project-org">Smart Eyewear Lab · Politecnico di Milano &amp; EssilorLuxottica</div>
-            <div class="project-desc">
-              Led end-to-end on-device CV algorithms: define requirements and milestones, align research and development, optimize for embedded constraints (quantization, lightweight compression), coordinate hardware integration from internal prototype to on-device demo and pilot acceptance. Mentored MSc/PhD students from research prototypes to deployable systems. Validated 2 operational demos on device in real-world conditions.
-            </div>
-            <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
-              <span class="tag">Computer Vision</span>
-              <span class="tag">Embedded AI</span>
-              <span class="tag">Edge Deployment</span>
-              <span class="tag">Quantization</span>
-            </div>
-          </div>
-        </div>
-        <div class="project-card">
-          <div class="project-icon-box">🩺</div>
-          <div>
-            <div class="project-role">Technical Coordinator · 2025 – 2026</div>
-            <div class="project-title">Health Monitoring from Ocular Imaging</div>
-            <div class="project-org">Smart Eyewear Lab · Politecnico di Milano &amp; EssilorLuxottica (under NDA)</div>
-            <div class="project-desc">
-              Non-invasive health monitoring for wearables: took the project from ethics committee approval to data collection with volunteers; designed the calibrated multi-camera setup and the segmentation and image-registration pipeline.
-            </div>
-            <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
-              <span class="tag">Computer Vision</span>
-              <span class="tag">Ethics Approval</span>
-              <span class="tag">Image Registration</span>
-              <span class="tag">Wearables</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-icon-box">⚙️</div>
-          <div>
-            <div class="project-role">Supervisor</div>
-            <div class="project-title">FLAME: Mixed-Precision Quantization for Embedded Devices</div>
-            <div class="project-org">Smart Eyewear Lab · Politecnico di Milano</div>
-            <div class="project-desc">
-              Layer-wise automatic mixed-precision quantization framework for edge deployment, developed with a multidisciplinary student team. Under review at ACM TOMS.
-            </div>
-            <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
-              <span class="tag">Quantization</span>
-              <span class="tag">Edge AI</span>
-              <span class="tag">Mixed Precision</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-icon-box">🎞️</div>
-          <div>
-            <div class="project-role">Supervisor</div>
-            <div class="project-title">Automated Egocentric Action Annotation with VLMs</div>
-            <div class="project-org">Smart Eyewear Lab · Project Aria glasses</div>
-            <div class="project-desc">
-              VLM-based labeling pipeline producing 36,000+ temporally localized action instances on the 300-hour Nymeria dataset.
-            </div>
-            <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
-              <span class="tag">VLMs</span>
-              <span class="tag">Action Recognition</span>
-              <span class="tag">Automatic Annotation</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-icon-box">🫁</div>
-          <div>
-            <div class="project-role">Data Scientist Lead / Statistical Collaborator</div>
-            <div class="project-title">Clinical Data Analysis: ECMO Neonatal Outcomes and Nitric Oxide Study</div>
-            <div class="project-org">Clinical collaborations · MGH (nitric oxide study)</div>
-            <div class="project-desc">
-              Survival analysis, logistic and mixed-effects regression and adjusted odds ratios on clinical cohorts. The nitric oxide study is published in Respiratory Care.
-            </div>
-            <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
-              <span class="tag">Survival Analysis</span>
-              <span class="tag">Clinical Data</span>
-              <span class="tag">Statistics</span>
-            </div>
-          </div>
-        </div>
-
-
-        <div class="project-card">
-          <div class="project-icon-box">🧠</div>
-          <div>
-            <div class="project-role">Project Lead · 2024</div>
-            <div class="project-title">LLMs for XAI: Future Directions for Explaining Explanations</div>
-            <div class="project-org">Data to AI Lab · MIT</div>
-            <div class="project-desc">
-              Investigating the use of Large Language Models to enhance Explainable AI by transforming ML explanations into human-readable narratives. Organized workstreams, ran user studies, supervised students, and co-authored publications on XAI interpretability and usability.
-            </div>
-            <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
-              <span class="tag">LLMs</span>
-              <span class="tag">XAI</span>
-              <span class="tag">User Studies</span>
-              <span class="tag">CHI 2024</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-icon-box">🌬️</div>
-          <div>
-            <div class="project-role">Co-Investigator · 2022–2024</div>
-            <div class="project-title">Zephyr: SME-Guided Framework for Predictive Maintenance</div>
-            <div class="project-org">MIT · Iberdrola</div>
-            <div class="project-desc">
-              Developed the Zephyr framework to integrate Subject Matter Expert knowledge into ML model development for wind turbine anomaly detection. Enables scalable, data-centric model development with SME expertise, enhancing both accuracy and viability of predictive maintenance pipelines.
-            </div>
-            <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
-              <span class="tag">Predictive Maintenance</span>
-              <span class="tag">AutoML</span>
-              <span class="tag">Time-Series</span>
-              <span class="tag">Industry</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-icon-box">🧩</div>
-          <div>
-            <div class="project-role">PhD Project · 2020–2023</div>
-            <div class="project-title">AI &amp; NLP Methods for Empowering Naive Users in Data Science</div>
-            <div class="project-org">Politecnico di Milano · ERC Advanced Grant (693174)</div>
-            <div class="project-desc">
-              Making data science accessible to users without a DS background. Created algorithms for automatic generation, labeling and filtering of prediction tasks for time-series data; designed conversational agents and AutoML tools for building ML pipelines through natural language.
-            </div>
-            <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
-              <span class="tag">AutoML</span>
-              <span class="tag">NLP</span>
-              <span class="tag">Conversational AI</span>
-              <span class="tag">ERC-funded</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-icon-box">🧬</div>
-          <div>
-            <div class="project-role">MSc Project · 2017–2019</div>
-            <div class="project-title">Fused Co-expression Networks for Cancer Gene Biomarker Identification</div>
-            <div class="project-org">Politecnico di Milano</div>
-            <div class="project-desc">
-              Developed a framework to infer relevant gene biomarkers using multiple gene co-expression networks for kidney, liver, and prostate cancers. Extraction via data-driven community detection pipelines, evaluated through functional analysis and literature validation.
-            </div>
-            <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
-              <span class="tag">Bioinformatics</span>
-              <span class="tag">Network Analysis</span>
-              <span class="tag">Cancer Genomics</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
+  <section class="wrap page-body">
+    <div class="list-head">
+      <h2>Selected projects</h2>
+      <span>10 projects</span>
     </div>
+    <div class="projects">
+      <article class="project">
+        <p class="meta"><span>AI Manager</span><span>Jun 2026 – now</span></p>
+        <h3>First AI product: from concept to pilot</h3>
+        <p class="org">Institute Itech, Milan</p>
+        <p class="desc">Brought the first product from concept to pilot, now in validation: requirements co-defined with neuroscientists, model development, software, integration and testing, and regulatory compliance. Leading two engineers and coordinating three neuroscientists.</p>
+        <p class="tags">Product delivery · Team leadership · EU AI Act · GDPR</p>
+      </article>
+      <article class="project">
+        <p class="meta"><span>Technical Coordinator</span><span>2025 – 2026</span></p>
+        <h3>On-device computer vision for smart eyewear</h3>
+        <p class="org">Smart Eyewear Lab, Politecnico di Milano &amp; EssilorLuxottica</p>
+        <p class="desc">End-to-end on-device CV: requirements and milestones, embedded optimization (quantization, lightweight compression) and hardware integration from internal prototype to on-device demo. Two operational demos validated in real-world conditions.</p>
+        <p class="tags">Computer vision · Embedded AI · Edge deployment</p>
+      </article>
+      <article class="project">
+        <p class="meta"><span>Technical Coordinator</span><span>2025 – 2026</span></p>
+        <h3>Health monitoring from ocular imaging</h3>
+        <p class="org">Smart Eyewear Lab, Politecnico di Milano &amp; EssilorLuxottica (under NDA)</p>
+        <p class="desc">Non-invasive health monitoring for wearables, from ethics committee approval to data collection with volunteers. I designed the calibrated multi-camera setup and the segmentation and image-registration pipeline.</p>
+        <p class="tags">Computer vision · Ethics approval · Image registration</p>
+      </article>
+      <article class="project">
+        <p class="meta"><span>Supervisor</span></p>
+        <h3>FLAME: mixed-precision quantization for embedded devices</h3>
+        <p class="org">Smart Eyewear Lab, Politecnico di Milano</p>
+        <p class="desc">A layer-wise automatic mixed-precision quantization framework for edge deployment, developed with a multidisciplinary student team. Under review at ACM TOMS.</p>
+        <p class="tags">Quantization · Edge AI</p>
+      </article>
+      <article class="project">
+        <p class="meta"><span>Supervisor</span></p>
+        <h3>Automated egocentric action annotation with VLMs</h3>
+        <p class="org">Smart Eyewear Lab, Project Aria glasses</p>
+        <p class="desc">A VLM-based labelling pipeline producing 36,000+ temporally localized action instances on the 300-hour Nymeria dataset.</p>
+        <p class="tags">VLMs · Action recognition · Automatic annotation</p>
+      </article>
+      <article class="project">
+        <p class="meta"><span>Statistical collaborator</span></p>
+        <h3>ECMO neonatal outcomes and inhaled nitric oxide</h3>
+        <p class="org">Clinical collaborations, MGH</p>
+        <p class="desc">Survival analysis, logistic and mixed-effects regression and adjusted odds ratios on clinical cohorts. The nitric oxide study is published in Respiratory Care.</p>
+        <p class="tags">Survival analysis · Clinical data · Statistics</p>
+      </article>
+      <article class="project">
+        <p class="meta"><span>Project Lead</span><span>2024</span></p>
+        <h3>LLMs for XAI: explaining explanations</h3>
+        <p class="org">Data to AI Lab, MIT</p>
+        <p class="desc">Using large language models to turn ML explanations into human-readable narratives. I organized the workstreams, ran user studies, supervised students and co-authored papers on XAI usability.</p>
+        <p class="tags">LLMs · XAI · User studies</p>
+      </article>
+      <article class="project">
+        <p class="meta"><span>Co-Investigator</span><span>2022 – 2024</span></p>
+        <h3>Zephyr: expert-guided predictive maintenance</h3>
+        <p class="org">MIT &amp; Iberdrola</p>
+        <p class="desc">A framework that brings subject-matter-expert knowledge into ML development for wind turbine anomaly detection, improving both the accuracy and viability of predictive maintenance pipelines.</p>
+        <p class="tags">Predictive maintenance · AutoML · Time series</p>
+      </article>
+      <article class="project">
+        <p class="meta"><span>PhD project</span><span>2020 – 2023</span></p>
+        <h3>AI and NLP to empower non-experts in data science</h3>
+        <p class="org">Politecnico di Milano, ERC Advanced Grant (693174)</p>
+        <p class="desc">Algorithms for automatic generation, labelling and filtering of prediction tasks for time series; conversational agents and AutoML tools for building ML pipelines through natural language.</p>
+        <p class="tags">AutoML · NLP · Conversational AI</p>
+      </article>
+      <article class="project">
+        <p class="meta"><span>MSc project</span><span>2017 – 2019</span></p>
+        <h3>Fused co-expression networks for cancer biomarkers</h3>
+        <p class="org">Politecnico di Milano</p>
+        <p class="desc">A framework to infer gene biomarkers from multiple co-expression networks for kidney, liver and prostate cancers, using community detection and validated through functional analysis.</p>
+        <p class="tags">Bioinformatics · Network analysis · Cancer genomics</p>
+      </article>
+    </div>
+  </section>
 
-    <!-- ACADEMIC SERVICE -->
-    <div class="section fade-in fade-in-delay-2">
-      <p class="section-subtitle">Community</p>
-      <h2 class="section-title">Academic Service</h2>
-      <div class="service-grid">
-        <div class="activity-card">
-          <span class="activity-icon">📋</span>
-          <div class="activity-label">Peer Review</div>
-          <div class="activity-title">Reviewer</div>
-          <div class="activity-detail">Reviewing for top ML and AI venues including IEEE and ACM conferences.</div>
+  <section class="band section">
+    <div class="wrap">
+      <p class="eyebrow">Community</p>
+      <h2 class="section-title">Academic service</h2>
+      <div class="service">
+        <div>
+          <p class="kind">Peer review</p>
+          <h3>Reviewer</h3>
+          <p>Reviewing for ML and AI venues, including IEEE and ACM conferences.</p>
         </div>
-        <div class="activity-card">
-          <span class="activity-icon">🎙️</span>
-          <div class="activity-label">Events</div>
-          <div class="activity-title">Workshop Organizer</div>
-          <div class="activity-detail">Co-organizing workshops on Human-Centered XAI and trustworthy AI at international conferences.</div>
+        <div>
+          <p class="kind">Events</p>
+          <h3>Workshop organizer</h3>
+          <p>Co-organizing workshops on human-centered XAI and trustworthy AI at international conferences.</p>
         </div>
-        <div class="activity-card">
-          <span class="activity-icon">📢</span>
-          <div class="activity-label">Talks</div>
-          <div class="activity-title">Invited Speaker</div>
-          <div class="activity-detail">Presenting research at conferences, seminars, and industry events on embedded AI and explainability.</div>
+        <div>
+          <p class="kind">Talks</p>
+          <h3>Invited speaker</h3>
+          <p>Presenting at conferences, seminars and industry events on embedded AI and explainability.</p>
         </div>
-        <div class="activity-card">
-          <span class="activity-icon">🤝</span>
-          <div class="activity-label">Industry</div>
-          <div class="activity-title">Research Collaborations</div>
-          <div class="activity-detail">Collaborative projects with EssilorLuxottica, Iberdrola, and Calvin Risk bridging academic research and industry needs.</div>
+        <div>
+          <p class="kind">Industry</p>
+          <h3>Research collaborations</h3>
+          <p>Projects with EssilorLuxottica, Iberdrola and Calvin Risk, bridging research and industry needs.</p>
         </div>
       </div>
     </div>
+  </section>
 
-    <!-- MENTORING -->
-    <div class="section fade-in fade-in-delay-3">
-      <p class="section-subtitle">Teaching &amp; Mentoring</p>
-      <h2 class="section-title">Student Supervision</h2>
-      <div class="mentoring-list">
-        <div class="mentoring-item">
-          <div class="mentoring-badge">🧭</div>
-          <div class="mentoring-info">
-            <div class="mentoring-type">Team Lead · Institute Itech · 2026 – Present</div>
-            <div class="mentoring-detail">Lead a team of 2 engineers: priorities, task allocation, sprint planning and code reviews.</div>
-          </div>
-        </div>
-        <div class="mentoring-item">
-          <div class="mentoring-badge">🎓</div>
-          <div class="mentoring-info">
-            <div class="mentoring-type">MSc Thesis Supervisor</div>
-            <div class="mentoring-detail">Supervised 7 MSc students on multimodal projects: VLMs, LLMs, small language models on constrained devices, Mamba, and quantization with knowledge distillation.</div>
-          </div>
-        </div>
-        <div class="mentoring-item">
-          <div class="mentoring-badge">🔬</div>
-          <div class="mentoring-info">
-            <div class="mentoring-type">PhD Co-Supervisor</div>
-            <div class="mentoring-detail">Supervised 2 PhD students on computer vision and embedded AI within the Smart Eyewear Lab, from data collection and annotation to training, benchmarking and deployment.</div>
-          </div>
-        </div>
-        <div class="mentoring-item">
-          <div class="mentoring-badge">💻</div>
-          <div class="mentoring-info">
-            <div class="mentoring-type">Teaching Assistant · 2020–2022</div>
-            <div class="mentoring-detail">Python for Bioinformatics (MSc), C and MATLAB (BSc), Machine Learning for high school students — Politecnico di Milano.</div>
-          </div>
-        </div>
-        <div class="mentoring-item">
-          <div class="mentoring-badge">🏫</div>
-          <div class="mentoring-info">
-            <div class="mentoring-type">ML Instructor (High School)</div>
-            <div class="mentoring-detail">Designed and taught a Machine Learning course for high school students, making AI approachable and exciting for young learners.</div>
-          </div>
-        </div>
+  <section class="section">
+    <div class="wrap split">
+      <div class="split-side">
+        <p class="eyebrow">Teaching &amp; mentoring</p>
+        <h2 class="section-title">Leading and supervising</h2>
       </div>
+      <ol class="split-main list mentoring">
+        <li>
+          <h3>Team lead</h3>
+          <div>
+            <p class="when">Institute Itech, 2026 – now</p>
+            <p>Leading a team of two engineers: priorities, task allocation, sprint planning and code reviews.</p>
+          </div>
+        </li>
+        <li>
+          <h3>MSc thesis supervisor</h3>
+          <div>
+            <p class="when">Politecnico di Milano</p>
+            <p>Supervised 7 MSc students on multimodal projects: VLMs, LLMs, small language models on constrained devices, Mamba, and quantization with knowledge distillation.</p>
+          </div>
+        </li>
+        <li>
+          <h3>PhD co-supervisor</h3>
+          <div>
+            <p class="when">Smart Eyewear Lab</p>
+            <p>Supervised 2 PhD students in computer vision and embedded AI, from data collection and annotation to training, benchmarking and deployment.</p>
+          </div>
+        </li>
+        <li>
+          <h3>Teaching assistant</h3>
+          <div>
+            <p class="when">Politecnico di Milano, 2020 – 2022</p>
+            <p>Python for Bioinformatics (MSc), C and MATLAB (BSc).</p>
+          </div>
+        </li>
+        <li>
+          <h3>ML instructor</h3>
+          <div>
+            <p class="when">High school outreach</p>
+            <p>Designed and taught a machine learning course for high school students, to make AI approachable for young learners.</p>
+          </div>
+        </li>
+      </ol>
     </div>
+  </section>
+</main>
 
-  </main>
-  <div id="footer-container"></div>
-  <script src="assets/js/layout.js"></script>
-  <script src="assets/js/main.js"></script>
+<div id="footer-container"></div>
+
+<script src="assets/js/layout.js"></script>
 </body>
 </html>
